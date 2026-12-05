@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<?import javafx.scene.text.*?>
+
+<AnchorPane fx:id="changePassPageId" prefHeight="350.0" prefWidth="525.0" style="-fx-background-color: #a3aabe;" xmlns="http://javafx.com/javafx/17.0.2-ea" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.banker.ChangePass">
+   <children>
+      <PasswordField fx:id="currentPassId" layoutX="149.0" layoutY="99.0" prefHeight="30.0" prefWidth="225.0" style="-fx-background-color: #D1D8EA;" />
+      <PasswordField fx:id="newPassId" layoutX="149.0" layoutY="175.0" prefHeight="30.0" prefWidth="225.0" style="-fx-background-color: #D1D8EA;" />
+      <Label layoutX="151.0" layoutY="68.0" prefHeight="30.0" prefWidth="186.0" text="Current Password :" textFill="#616e9a" />
+      <Label layoutX="151.0" layoutY="144.0" prefHeight="30.0" prefWidth="186.0" text="New Password :" textFill="#616e9a" />
+      <Button fx:id="okId" layoutX="220.0" layoutY="275.0" mnemonicParsing="false" prefHeight="38.0" prefWidth="83.0" style="-fx-background-color: #7784B0;" text="Ok" textAlignment="CENTER" textFill="WHITE">
+         <font>
+            <Font size="17.0" />
+         </font>
+      </Button>
+      <Label fx:id="statusId" layoutX="14.0" layoutY="13.0" prefHeight="24.0" prefWidth="250.0" textFill="#1e1e2c">
+         <font>
+            <Font size="14.0" />
+         </font></Label>
+      <Button fx:id="backId" layoutX="22.0" layoutY="301.0" mnemonicParsing="false" style="-fx-background-color: #1e1e2c;" text="Back" textFill="#e8f0ff" />
+   </children>
+</AnchorPane>

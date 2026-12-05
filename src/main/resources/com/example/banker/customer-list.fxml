@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<?import javafx.scene.text.*?>
+
+<AnchorPane fx:id="customerListPageId" prefHeight="400.0" prefWidth="600.0" style="-fx-background-color: #7784B0;" xmlns="http://javafx.com/javafx/17.0.2-ea" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.banker.CustomerList">
+   <children>
+      <TableView fx:id="tableId" layoutX="79.0" layoutY="84.0" prefHeight="287.0" prefWidth="442.0" tableMenuButtonVisible="true">
+        <columns>
+          <TableColumn fx:id="numberId" prefWidth="21.5999755859375" text="/" />
+          <TableColumn fx:id="nameId" prefWidth="128.00006103515625" text="Name" />
+            <TableColumn fx:id="codeId" prefWidth="110.4000244140625" text="National Code" />
+            <TableColumn fx:id="cardId" prefWidth="165.59991455078125" text="Card Number" />
+        </columns>
+      </TableView>
+      <Label layoutX="78.0" layoutY="13.0" prefHeight="48.0" prefWidth="201.0" text="Customer List" textFill="#1e1e2c">
+         <font>
+            <Font name="Gabriola" size="31.0" />
+         </font>
+      </Label>
+      <Button fx:id="backId" layoutX="545.0" layoutY="14.0" mnemonicParsing="false" style="-fx-background-color: #1e1e2c;" text="Back" textFill="#e3e5ff" />
+   </children>
+</AnchorPane>

@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<?import javafx.scene.text.*?>
+
+<AnchorPane fx:id="mainPageId" maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="400.0" prefWidth="600.0" style="-fx-background-color: #a3aabe;" xmlns="http://javafx.com/javafx/17.0.2-ea" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.banker.HelloController">
+   <children>
+      <Button fx:id="loginId" layoutX="256.0" layoutY="287.0" mnemonicParsing="false" prefHeight="42.0" prefWidth="88.0" style="-fx-background-color: #1e1e2c;" text="Login" textFill="#c7c7c7">
+         <font>
+            <Font size="17.0" />
+         </font>
+      </Button>
+      <TextField fx:id="usernameId" cache="true" layoutX="162.0" layoutY="120.0" prefHeight="34.0" prefWidth="276.0" promptText="Username" style="-fx-background-color: #616e9a;">
+         <font>
+            <Font size="14.0" />
+         </font>
+      </TextField>
+      <PasswordField fx:id="passwordId" layoutX="162.0" layoutY="173.0" prefHeight="34.0" prefWidth="276.0" promptText="Password" style="-fx-background-color: #616e9a;">
+         <font>
+            <Font size="14.0" />
+         </font>
+      </PasswordField>
+      <Label fx:id="statusId" layoutX="22.0" layoutY="16.0" prefHeight="23.0" prefWidth="380.0" textFill="#1e1e2c">
+         <font>
+            <Font name="Verdana" size="14.0" />
+         </font></Label>
+   </children>
+</AnchorPane>
